@@ -1,5 +1,5 @@
 $ErrorActionPreference='Stop'
-Add-Type -Path "$PSScriptRoot\src\BorderTracker.cs"
+Add-Type -Path "$PSScriptRoot\HellMaiden\BorderTracker.cs"
 $t=[BorderTracker]::new()
 foreach($case in '20,0','0,0','0,10','20,10','0,0'){
  $x,$y=$case.Split(',') | ForEach-Object {[int]$_}
